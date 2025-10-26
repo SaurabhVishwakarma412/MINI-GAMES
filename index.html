@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Games Hub</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      color: #38bdf8;
+      font-size: 2.5rem;
+      text-align: center;
+      background-color: #1e293b;
+      padding: 15px 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(56, 189, 248, 0.4);
+      width: fit-content;
+      margin: 20px auto;
+      letter-spacing: 1px;
+      transition: transform 0.3s ease;
+      margin: 40px;
+    }
+
+    /* Simple hover effect */
+    h1:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 16px rgba(56, 189, 248, 0.6);
+    }
+
+
+    .games-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      width: 100%;
+      max-width: 900px;
+    }
+
+    .game-card {
+      background: #1e293b;
+      border-radius: 10px;
+      overflow: hidden;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .game-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 20px rgba(56, 189, 248, 0.4);
+    }
+
+    .game-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .game-card:hover img {
+      transform: scale(1.05);
+    }
+
+    .game-name {
+      padding: 12px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: #e2e8f0;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Mini Games Hub</h1>
+
+  <div class="games-container">
+    <a href="Tic-Tac-Toe.html" class="game-card">
+      <img
+        src="https://plus.unsplash.com/premium_photo-1673735396428-d51dc2a7a62d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8dGljJTIwdGFjJTIwdG9lfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+        alt="Tic Tac Toe">
+      <div class="game-name">Tic Tac Toe</div>
+    </a>
+
+    <a href="Rock-Paper-Scissor.html" class="game-card">
+      <img src="Rock-paper-scissor.png" alt="Rock Paper Scissors">
+      <div class="game-name">Rock Paper Scissors</div>
+    </a>
+
+    <a href="FlipCard.html" class="game-card">
+      <img src="Fruits.png" alt="Card Flip Game">
+      <div class="game-name">Card Flip</div>
+    </a>
+
+    <a href="GuessNumber.html" class="game-card">
+      <img src="Number-guess.png" alt="Number Guessing Game">
+      <div class="game-name">Guess The Number</div>
+    </a>
+  </div>
+
+  <footer>© 2025 Mini Games Collection by Saurabh</footer>
+</body>
+
+</html>

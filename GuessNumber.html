@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Number Guessing Game</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #1e293b;
+      color: #f8fafc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .game-container {
+      background: #0f172a;
+      padding: 60px 100px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+      color: #38bdf8;
+      font-size: 40px;
+    }
+
+    input {
+      padding: 16px;
+      width: 150px;
+      border: none;
+      border-radius: 10px;
+      margin-top: 10px;
+      font-size: 20px;
+    }
+
+    button {
+      padding: 16px 32px;
+      background-color: #38bdf8;
+      color: #0f172a;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-left: 10px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background-color: #0ea5e9;
+    }
+
+    p {
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="game-container">
+    <h1>Number Guessing Game</h1>
+    <h2>Guess a number between 1 and 20</h2>
+    <input type="number" id="guess" placeholder="Enter guess" />
+    <button onclick="checkGuess()">Guess</button>
+    <p id="message"></p>
+  </div>
+
+  <script>
+    let randomNumber = Math.floor(Math.random() * 20) + 1;
+    let attempts = 0;
+
+    function checkGuess() {
+      const userGuess = Number(document.getElementById("guess").value);
+      const message = document.getElementById("message");
+      attempts++;
+        if(userGuess<1 || userGuess>20){
+            message.textContent = "Number should be between 1 and 20.";
+
+        }
+      else if (userGuess === randomNumber) {
+        message.textContent = `🎉 Correct! The number was ${randomNumber}. You guessed it in ${attempts} tries.`;
+        message.style.color = "#22c55e";
+      } else if (userGuess < randomNumber) {
+        message.textContent = "Too low! Try again.";
+        message.style.color = "#f59e0b";
+      } else if (userGuess > randomNumber) {
+        message.textContent = "Too high! Try again.";
+        message.style.color = "#f59e0b";
+      }
+    }
+  </script>
+</body>
+</html>
